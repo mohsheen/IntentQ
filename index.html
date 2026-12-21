@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="IntentQ checks short operational messages for contradictions, meaning drift, and dropped intent, with evidence-linked human review."
+    >
+    <meta name="theme-color" content="#071d36">
+    <title>IntentQ | Verify what your messages mean</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css?v=9">
+    <script src="script.js?v=9" defer></script>
+  </head>
+  <body class="home-page" id="top">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="IntentQ home">
+        <img src="assets/intentq-logo.jpeg" alt="IntentQ">
+      </a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a class="current" href="index.html" aria-current="page">Home</a>
+        <a href="#problem">Problem</a>
+        <a href="#how">How it works</a>
+        <a href="#use-cases">Use cases</a>
+        <a href="#research">Research</a>
+        <a class="nav-contact" href="contact/index.html">Contact <span aria-hidden="true">&rarr;</span></a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero">
+        <canvas class="wave-network-canvas" aria-hidden="true"></canvas>
+        <canvas class="semantic-field" aria-hidden="true"></canvas>
+        <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="hero-kicker"><span aria-hidden="true"></span> Quantum-inspired semantic verification</p>
+          <h1>Your intent, checked.<br><span>Your decisions, clearer.</span></h1>
+          <p class="hero-summary">
+            IntentQ is developing software to check whether summaries, handovers,
+            and operational updates still match their source intent—across any
+            workflow where accuracy and human review matter.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="contact/index.html">
+              Get in touch <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="button button-secondary" href="technology/index.html">See how it works</a>
+          </div>
+          <p class="stage-note">
+            <span aria-hidden="true"></span>
+            Early-stage &middot; Non-generative &middot; Human-reviewed
+          </p>
+        </div>
+
+        <div class="hero-visual" aria-label="Illustrative transport and public-service verification scenarios">
+          <span class="scan-line" aria-hidden="true"></span>
+          <div class="demo-toolbar" aria-label="Choose an illustrative workflow">
+            <span><i aria-hidden="true"></i> Live concept</span>
+            <div role="group" aria-label="Example selection">
+              <button class="demo-tab active" type="button" data-demo="freight" aria-pressed="true">Transport</button>
+              <button class="demo-tab" type="button" data-demo="service" aria-pressed="false">Public service</button>
+              <button class="demo-tab" type="button" data-demo="finance" aria-pressed="false">Finance</button>
+            </div>
+          </div>
+          <div class="visual-grid" aria-hidden="true"></div>
+          <div class="intent-card intent-card-source">
+            <p class="card-label"><span></span> <span data-demo-source>09:12 · Operator note</span></p>
+            <p data-demo-source-text>Box cleared, released to carrier for afternoon pickup.</p>
+            <div class="card-meta"><span data-demo-context>Container exception</span> <strong>Illustrative</strong></div>
+          </div>
+          <div class="comparison-line" aria-hidden="true">
+            <span class="comparison-node"></span>
+            <span class="comparison-path"></span>
+            <span class="comparison-node active"></span>
+          </div>
+          <div class="analysis-stages" aria-hidden="true">
+            <span class="active">Source aligned</span>
+            <span>Meaning compared</span>
+            <span>Review required</span>
+          </div>
+          <div class="intent-card intent-card-output">
+            <p class="card-label"><span></span> <span data-demo-event>09:40 · EDI status event</span></p>
+            <p data-demo-event-text>Status: customs hold applied.</p>
+            <div class="review-flag">
+              <span aria-hidden="true">!</span>
+              <span data-demo-flag>Needs review: status contradiction</span>
+            </div>
+          </div>
+          <p class="visual-caption">2 linked sources &middot; Source words retained &middot; Analyst confirms or dismisses</p>
+        </div>
+      </section>
+
+      <section id="problem" class="home-section problem-section qf-editorial" aria-labelledby="problem-title">
+        <div class="section-heading">
+          <p class="eyebrow">The problem</p>
+          <h2 id="problem-title">Fluent wording does not guarantee preserved meaning.</h2>
+        </div>
+        <div class="meaning-network" aria-label="How meaning can change across connected updates">
+          <div class="meaning-node meaning-source">
+            <span>01</span>
+            <strong>Source</strong>
+            <small>Approved context</small>
+          </div>
+          <div class="meaning-path" aria-hidden="true"><span></span></div>
+          <div class="meaning-node meaning-update">
+            <span>02</span>
+            <strong>Update</strong>
+            <small>Message or summary</small>
+          </div>
+          <div class="meaning-path" aria-hidden="true"><span></span></div>
+          <div class="meaning-node meaning-review">
+            <span>03</span>
+            <strong>Review</strong>
+            <small>Check what changed</small>
+          </div>
+        </div>
+        <div class="problem-grid">
+          <p class="section-lead">
+            Across transport, logistics, education, finance, and public services,
+            information is constantly summarised, transferred, and generated.
+          </p>
+          <div class="feature-list">
+            <article>
+              <span class="feature-number">01</span>
+              <div>
+                <h3>Context becomes fragmented</h3>
+                <p>Relevant information is spread across records, messages, systems, and handovers.</p>
+              </div>
+            </article>
+            <article>
+              <span class="feature-number">02</span>
+              <div>
+                <h3>Small changes alter intent</h3>
+                <p>Actors, conditions, timing, negation, and obligations can quietly change.</p>
+              </div>
+            </article>
+            <article>
+              <span class="feature-number">03</span>
+              <div>
+                <h3>Similarity is not verification</h3>
+                <p>A fluent or similar answer can still contradict the approved source.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="how"
+        aria-labelledby="how-title"
+        style="border-top: 1px solid rgb(38, 43, 74); border-bottom: 1px solid rgb(38, 43, 74); background: rgb(17, 20, 43); color: rgb(232, 234, 242);"
+      >
+        <div style="max-width: 1200px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 48px;">
+          <div style="max-width: 760px; display: flex; flex-direction: column; gap: 16px;">
+            <p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(91, 225, 200);">How it works</p>
+            <h2 id="how-title" style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: clamp(32px, 3.8vw, 48px); line-height: 1.1; letter-spacing: -0.02em;">From scattered notes to an evidence-linked flag.</h2>
+          </div>
+          <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 16px;">
+            <li style="border-top: 2px solid rgb(91, 225, 200); padding-top: 20px; display: flex; flex-direction: column; gap: 8px;">
+              <span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; color: rgb(141, 147, 174);">01</span>
+              <h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 20px;">Ingest</h3>
+              <p style="margin: 0; color: rgb(169, 175, 198); font-size: 15px;">Timestamped notes plus structured records — EDI events, orders, handovers.</p>
+            </li>
+            <li style="border-top: 2px solid rgb(91, 225, 200); padding-top: 20px; display: flex; flex-direction: column; gap: 8px;">
+              <span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; color: rgb(141, 147, 174);">02</span>
+              <h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 20px;">Align</h3>
+              <p style="margin: 0; color: rgb(169, 175, 198); font-size: 15px;">Normalise terms and link each message to the same entity and event.</p>
+            </li>
+            <li style="border-top: 2px solid rgb(91, 225, 200); padding-top: 20px; display: flex; flex-direction: column; gap: 8px;">
+              <span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; color: rgb(141, 147, 174);">03</span>
+              <h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 20px;">Compose</h3>
+              <p style="margin: 0; color: rgb(169, 175, 198); font-size: 15px;">Map grammar and roles into a compositional representation — our Quantum Semantic Kernel.</p>
+            </li>
+            <li style="border-top: 2px solid rgb(91, 225, 200); padding-top: 20px; display: flex; flex-direction: column; gap: 8px;">
+              <span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; color: rgb(141, 147, 174);">04</span>
+              <h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 20px;">Score</h3>
+              <p style="margin: 0; color: rgb(169, 175, 198); font-size: 15px;">Measure consistency, intent equivalence and drift against the prior or expected state.</p>
+            </li>
+            <li style="border-top: 2px solid rgb(91, 225, 200); padding-top: 20px; display: flex; flex-direction: column; gap: 8px;">
+              <span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; color: rgb(141, 147, 174);">05</span>
+              <h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 20px;">Review</h3>
+              <p style="margin: 0; color: rgb(169, 175, 198); font-size: 15px;">An analyst sees the flag, the source words and the reason, then confirms or dismisses.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="research" class="home-section why-section" aria-labelledby="why-title">
+        <div class="section-heading">
+          <p class="eyebrow">Why IntentQ</p>
+          <h2 id="why-title">Built to be traceable, repeatable, and adaptable.</h2>
+        </div>
+        <div class="why-grid">
+          <article><h3>Evidence-linked</h3><p>Flags are tied to source words, reason codes, and version references.</p></article>
+          <article><h3>Human-reviewed</h3><p>IntentQ supports review; it does not replace the responsible decision-maker.</p></article>
+          <article><h3>Domain-adaptable</h3><p>Domain records and policies can define which actors, conditions, and obligations matter.</p></article>
+          <article><h3>Local-first</h3><p>The proposed design can be evaluated beside existing local systems and records.</p></article>
+        </div>
+      </section>
+
+      <section id="use-cases" class="home-section potential-section" aria-labelledby="potential-title">
+        <div class="use-case-orbits" aria-hidden="true">
+          <span class="use-orbit use-orbit-one"></span>
+          <span class="use-orbit use-orbit-two"></span>
+          <span class="use-orbit use-orbit-three"></span>
+          <span class="use-node use-node-mint mint-one"></span>
+          <span class="use-node use-node-mint mint-two"></span>
+          <span class="use-node use-node-gold gold-one"></span>
+          <span class="use-node use-node-gold gold-two"></span>
+          <span class="use-node use-node-lavender lavender-one"></span>
+          <span class="use-node use-node-lavender lavender-two"></span>
+        </div>
+        <div class="section-heading">
+          <p class="eyebrow">Use cases</p>
+          <h2 id="potential-title">Learn where IntentQ can help.</h2>
+        </div>
+        <div class="application-grid">
+          <article class="application-card">
+            <span class="card-icon" aria-hidden="true">01</span>
+            <h3>Transportation and logistics</h3>
+            <p>Compare operational notes with status events, orders, and handovers.</p>
+            <span class="application-status">Illustrative domain</span>
+            <button class="card-expand" type="button" aria-expanded="false">
+              Pilot question <span aria-hidden="true">+</span>
+            </button>
+            <p class="card-detail" hidden>Transport is an illustrative test case: can a release note and linked status event be compared while keeping an analyst in control?</p>
+          </article>
+          <article class="application-card">
+            <span class="card-icon" aria-hidden="true">02</span>
+            <h3>Education and public services</h3>
+            <p>Review whether policy summaries, referrals, or service updates preserve approved obligations and conditions.</p>
+            <span class="application-status">Potential application</span>
+            <button class="card-expand" type="button" aria-expanded="false">
+              Pilot question <span aria-hidden="true">+</span>
+            </button>
+            <p class="card-detail" hidden>Can domain-specific requirements, actors, timing, and obligations remain traceable across a generated summary or handover?</p>
+          </article>
+          <article class="application-card">
+            <span class="card-icon" aria-hidden="true">03</span>
+            <h3>Finance and regulated review</h3>
+            <p>Support review of changed conditions, approvals, exceptions, and evidence across controlled documents and messages.</p>
+            <span class="application-status">Potential application</span>
+            <button class="card-expand" type="button" aria-expanded="false">
+              Research question <span aria-hidden="true">+</span>
+            </button>
+            <p class="card-detail" hidden>Can required conditions, exceptions, and approvals be compared against an authorised reference without replacing the responsible reviewer?</p>
+          </article>
+        </div>
+        <a class="text-link centered-link" href="use-cases/index.html">View all potential use cases <span aria-hidden="true">&rarr;</span></a>
+      </section>
+
+      <section class="partnership-callout" aria-labelledby="partnership-title">
+        <div>
+          <p class="eyebrow">Investors and partners</p>
+          <h2 id="partnership-title">Have a workflow where meaning matters?</h2>
+          <p>
+            Let’s discuss a controlled design pilot and the evidence needed to
+            evaluate IntentQ in your environment.
+          </p>
+        </div>
+        <a class="button button-light" href="contact/index.html">Get in touch <span aria-hidden="true">&rarr;</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="footer-brand" href="index.html" aria-label="IntentQ home">Intent<span>Q</span></a>
+        <p class="company-line">IntentQ Pty Ltd · ACN 700 364 512 · Australia</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="#problem">Problem</a>
+        <a href="#how">How it works</a>
+        <a href="#use-cases">Use cases</a>
+        <a href="#research">Research</a>
+        <a href="contact/index.html">Contact</a>
+      </nav>
+      <div class="legal-nav">
+        <a href="privacy/index.html">Privacy policy</a>
+        <a href="terms/index.html">Terms</a>
+      </div>
+    </footer>
+  </body>
+</html>

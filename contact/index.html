@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Get in touch with IntentQ about investment, grant opportunities, research collaborations, or customer pilots."
+    >
+    <meta name="theme-color" content="#ffffff">
+    <title>Contact | IntentQ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js?v=2" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <a class="brand" href="../index.html" aria-label="IntentQ home">
+        <img src="../assets/intentq-logo.jpeg" alt="IntentQ">
+      </a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../technology/index.html">Technology</a>
+        <a href="../use-cases/index.html">Use cases</a>
+        <a class="current" href="index.html" aria-current="page">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="contact-layout" aria-labelledby="page-title">
+        <div class="intro">
+          <p class="eyebrow"><span aria-hidden="true"></span> IntentQ / Contact</p>
+          <h1 id="page-title">Get in touch<span>.</span></h1>
+          <p class="intro-copy">
+            Does your workflow depend on summaries, handovers, status updates, or
+            records preserving the original intent? Tell us about the information
+            flow and we can discuss a controlled evaluation with success measures
+            agreed up front.
+          </p>
+          <div class="audience-note">
+            <span class="audience-mark" aria-hidden="true">Q</span>
+            <p>Cross-domain design-partner, research, and investment inquiries.</p>
+          </div>
+        </div>
+
+        <div class="form-panel" id="contact">
+          <div class="form-heading">
+            <p class="eyebrow">Start a conversation</p>
+            <h2>Contact form</h2>
+            <p>Share a little about what you have in mind.</p>
+          </div>
+
+          <form id="contact-form">
+            <div class="field-grid">
+              <div class="field">
+                <label for="name">Name <span aria-hidden="true">*</span></label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="email">Email <span aria-hidden="true">*</span></label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                >
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="organization">Organization</label>
+              <input
+                id="organization"
+                name="organization"
+                type="text"
+                autocomplete="organization"
+              >
+            </div>
+
+            <div class="field">
+              <label for="inquiry">Inquiry type <span aria-hidden="true">*</span></label>
+              <select id="inquiry" name="inquiry" required>
+                <option value="" selected disabled>Select an inquiry type</option>
+                <option value="investment">Investment</option>
+                <option value="grant">Grant or funding</option>
+                <option value="research">Research collaboration</option>
+                <option value="customer">Customer or pilot</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Message <span aria-hidden="true">*</span></label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+
+            <div class="consent-row">
+              <input id="consent" name="consent" type="checkbox" required>
+              <label for="consent">
+                I have read the <a href="../privacy/index.html">Privacy Policy</a>.
+                <span aria-hidden="true">*</span>
+              </label>
+            </div>
+
+            <p class="form-note">
+              Please do not include sensitive or confidential information.
+              The contact form is a preview and is not connected to an inbox yet.
+            </p>
+            <button class="submit-button" type="submit">
+              <span>Send message</span>
+              <span class="button-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="../index.html" aria-label="IntentQ home">Intent<span>Q</span></a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="../index.html">Home</a>
+        <a href="../technology/index.html">Technology</a>
+        <a href="../use-cases/index.html">Use cases</a>
+        <a href="index.html" aria-current="page">Contact</a>
+      </nav>
+      <div class="legal-nav">
+        <a href="../privacy/index.html">Privacy policy</a>
+        <a href="../terms/index.html">Terms</a>
+      </div>
+    </footer>
+  </body>
+</html>
